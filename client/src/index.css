@@ -1,0 +1,117 @@
+:root {
+  font-family: 'Sarabun', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* Custom styles for Thai text */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.btn {
+  font-weight: 500;
+}
+
+/* Card styles */
+.card {
+  border: none;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.card-header {
+  background-color: #fff;
+  border-bottom: 2px solid #e9ecef;
+  font-weight: 600;
+}
+
+/* Table styles */
+.table {
+  font-size: 0.95rem;
+}
+
+.table thead th {
+  font-weight: 600;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* Loading spinner */
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* Alert styles */
+.alert {
+  border-radius: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.85rem;
+  }
+  
+  .btn {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* src/index.css */
+* {
+  font-family: 'Kanit', sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ปรับขนาดหัวข้อให้ใหญ่ขึ้น + หนา */
+.form-label {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+/* ปุ่มและ input */
+.form-control,
+.form-select,
+.btn {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+/* หัวข้อใหญ่ */
+h3 {
+  font-size: 26px !important;
+  font-weight: 700 !important;
+}
+
+/* ปฏิทิน */
+.react-datepicker,
+.react-datepicker * {
+  font-family: 'Kanit', sans-serif !important;
+  font-weight: 500 !important;
+}
+
+
